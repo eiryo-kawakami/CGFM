@@ -1,8 +1,8 @@
-# CGFM: a compact CGM foundation model pretrained only to forecast
+# CGFM: a compact CGM foundation model
 
-Code for the paper *"A compact CGM foundation model pretrained only to forecast: horizon-resolved benchmarking
-against simple personal rules and zero-shot time-series models, next-day profiles and complication screening"*
-(Kawakami et al., arXiv, 2026).
+Code for the paper *"A compact CGM foundation model for short-term and next-day glucose forecasting
+and complication screening, benchmarked against simple personal rules and zero-shot time-series models"*
+(Zhao et al., medRxiv, 2026).
 
 CGFM is a 0.73-million-parameter generative transformer that reads the last 24 h of continuous glucose monitoring
 (CGM) at 15-min resolution, the glucose at the same clock time on the previous 7 days and the previous 7 days as
@@ -71,8 +71,8 @@ and run `classification.py` on them with `--save_dir ./result_repeat/classificat
 
 ## Citation
 
-Kawakami E, Zhao X, Chida K, Masuyama A, Tokunaga S, Iwasa K, Fujino K, Kobayashi Y. A compact CGM foundation model
-pretrained only to forecast. arXiv (2026).
+Zhao X, Chida K, Masuyama A, Kobayashi Y, Iwasa K, Fujino K, Tokunaga S, Kawakami E. A compact CGM foundation model for short-term and next-day
+glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models. medRxiv (2026).
 
 Code: https://github.com/eiryo-kawakami/CGFM
 
