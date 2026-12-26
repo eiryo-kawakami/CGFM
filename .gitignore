@@ -1,0 +1,32 @@
+# data (never commit participant data)
+*.csv
+*.csv.gz
+*.h5
+*.xlsx
+*.txt
+!requirements*.txt
+*.zip
+**/raw/
+**/S1/
+**/dataset/
+**/dataset_*/
+# model weights and outputs
+*.pth
+*.pt
+*.npz
+*.npy
+*.pkl
+cgfm/exp/
+cgfm/eval_v2_*/
+cgfm/feature_v2/
+cgfm/feature_v3/
+cgfm/result_v2/
+cgfm/result_repeat/
+cgfm/readout_v3*
+cgfm/stratified_glycemia*/
+cgfm/paper_cell/figs/
+cgfm/paper_cell/tables/
+cgfm/paper_cell/cache/
+*.log
+__pycache__/
+.ipynb_checkpoints/

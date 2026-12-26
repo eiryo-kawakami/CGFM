@@ -1,0 +1,5 @@
+# Separate environment for the zero-shot time-series foundation models (evaluate_tsfm_horizon.py)
+-r requirements.txt
+chronos-forecasting==2.3.2
+timesfm==3.0.2
+transformers==5.25.0
